@@ -1,0 +1,8 @@
+# proofdraw v2
+# draw: 20A4
+# chain: quicknet
+# round: 34635993
+# round_time: 2026-12-08T06:29:03Z
+# entries: 2
+51LF-BQ5ZLRUS
+51LF-HJVPBDVD
