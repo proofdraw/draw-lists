@@ -1,0 +1,7 @@
+# proofdraw v2
+# draw: JGTD
+# chain: quicknet
+# round: 34637843
+# round_time: 2026-12-08T08:01:33Z
+# entries: 1
+WLTC-0VOBTC90
