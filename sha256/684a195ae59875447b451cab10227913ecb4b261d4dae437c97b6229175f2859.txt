@@ -1,0 +1,7 @@
+# proofdraw v2
+# draw: M7R8
+# chain: quicknet
+# round: 34673023
+# round_time: 2026-12-09T13:20:33Z
+# entries: 1
+NAVY-79YDZPKU
