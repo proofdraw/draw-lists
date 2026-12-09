@@ -1,0 +1,8 @@
+# proofdraw v2
+# draw: 04XB
+# chain: quicknet
+# round: 34659423
+# round_time: 2026-12-09T02:00:33Z
+# entries: 2
+X6BR-EDLVKWQX
+X6BR-W6DUBNAH
