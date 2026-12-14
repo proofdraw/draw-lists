@@ -1,0 +1,7 @@
+# proofdraw v2
+# draw: 47JF
+# chain: quicknet
+# round: 34819923
+# round_time: 2026-12-14T15:45:33Z
+# entries: 1
+UW8V-QOGMYUL4
