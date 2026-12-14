@@ -1,0 +1,10 @@
+# proofdraw v2
+# draw: RVQJ
+# chain: quicknet
+# round: 34803434
+# round_time: 2026-12-14T02:01:06Z
+# entries: 4
+TNYP-DDNRWQSX
+TNYP-F0BVPPG7
+TNYP-ESMQWHW3
+TNYP-F2AIQGPF
