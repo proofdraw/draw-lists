@@ -1,0 +1,11 @@
+# proofdraw v2
+# draw: CAPS
+# chain: quicknet
+# round: 34861035
+# round_time: 2026-12-16T02:01:09Z
+# entries: 5
+JKON-PRWTSQEB
+JKON-KTQKCGDU
+JKON-VOCCMFQV
+JKON-OS8QTAHQ
+JKON-TLAGBPTR
