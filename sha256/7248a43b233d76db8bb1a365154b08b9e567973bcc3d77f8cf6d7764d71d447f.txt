@@ -1,0 +1,7 @@
+# proofdraw v2
+# draw: 3TK0
+# chain: quicknet
+# round: 34902023
+# round_time: 2026-12-17T12:10:33Z
+# entries: 1
+2K4P-RVL25I6V
