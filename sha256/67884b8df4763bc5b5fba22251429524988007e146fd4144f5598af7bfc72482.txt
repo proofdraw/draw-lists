@@ -1,0 +1,7 @@
+# proofdraw v2
+# draw: CEZJ
+# chain: quicknet
+# round: 34918634
+# round_time: 2026-12-18T02:01:06Z
+# entries: 1
+TX4Y-VPFNG3G1
